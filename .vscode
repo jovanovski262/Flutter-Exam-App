@@ -1,0 +1,10 @@
+{
+    "editor.acceptSuggestionOnEnter": "off",
+    "[dart]": {
+        "editor.defaultFormatter": "Dart-Code.dart-code",
+        "editor.formatOnType": false,
+        "editor.formatOnSave": false
+    },
+    "prettier.enable": false,
+    "dart.enableSdkFormatter": false
+}
